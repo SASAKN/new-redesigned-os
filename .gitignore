@@ -1,0 +1,11 @@
+limine/
+kernel/freestnd-c-hdrs/
+kernel/src/cc-runtime/
+kernel/src/limine.hdrs
+OVMF_CODE.fd
+*.elf
+*.o
+*.fd
+*.efi
+*.iso
+.DS_Store
